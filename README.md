@@ -7,6 +7,7 @@ This is a solution to the [Product list with cart challenge on Frontend Mentor](
 ### The challenge
 
 Users should be able to:
+
 - Add, remove, and adjust quantities of items in the cart
 - View an order confirmation modal and reset selections
 - Navigate and interact with the project using only a keyboard
@@ -14,8 +15,7 @@ Users should be able to:
 
 ### Links
 
-- **Solution URL:** [Add solution URL here](https://your-solution-url.com)
-- **Live Site URL:** [Add live site URL here](https://your-live-site-url.com)
+- **Live Site URL:** [Add live site URL here](https://product-list-with-cart-tj.netlify.app/)
 
 ## My process
 
@@ -23,11 +23,11 @@ Users should be able to:
 
 - Semantic HTML5 markup, CSS custom properties, Flexbox, and CSS Grid
 - Mobile-first workflow
-- Vanilla JavaScript / [React](https://reactjs.org) 
+- Vanilla JavaScript / [React](https://reactjs.org)
 
 ### What I learned
 
-This project focused on synchronizing UI updates across components—such as managing dynamic data rendering from `data.json`, state synchronization for cart quantities, and keyboard accessibility for modals. 
+This project focused on synchronizing UI updates across components—such as managing dynamic data rendering from `data.json`, state synchronization for cart quantities, and keyboard accessibility for modals.
 
 Example logic for calculating total cart costs can be reviewed or adapted directly from your codebase.
 
@@ -35,6 +35,5 @@ Example logic for calculating total cart costs can be reviewed or adapted direct
 
 Future iterations will focus on enhanced accessibility (such as ARIA live regions and focus traps) and data persistence using `localStorage`.
 
-
-- Frontend Mentor - [@yourusername](https://frontendmentor.io)
-- GitHub - [@yourusername](https://github.com)
+- Frontend Mentor - [@yourusername](https://frontendmentor.io/OkIbrahim)
+- GitHub - [@yourusername](https://github.com/OkIbrahim)
