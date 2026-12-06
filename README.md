@@ -15,7 +15,7 @@ Users should be able to:
 
 ### Links
 
-- **Live Site URL:** [Add live site URL here](https://product-list-with-cart-tj.netlify.app/)
+- **Live Site URL:** (https://product-list-with-cart-tj.netlify.app/)
 
 ## My process
 
